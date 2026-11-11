@@ -37,6 +37,52 @@ export const aboutData = {
 
 // -------------------------  PROJECTS  ----------------------------
 export const projectsData = [
+  // 18. SPIDERMAN 3D PORTFOLIO
+  {
+    id: 18,
+    title: "spiderman 3d portfolio",
+    projectType: "frontend-project",
+    projectImg: "./images/projects/18.jpg",
+    projectDiscription:
+      "This portfolio is the next chapter of my journey. After seeing Bruno Simon’s latest portfolio, I felt inspired to upgrade mine. Since building my first 3D portfolio, my skills have grown far beyond what it could show, and I had much more to showcase. I wanted a space that reflects who I am today: a developer who is more confident, more capable, and always pushing to create more immersive experiences. This is the result of that growth, and it’s only the beginning of what I plan to build.",
+    techStack: [
+      {
+        key: "frontend",
+        value: "next.js",
+      },
+      {
+        key: "3d-rendering",
+        value: "3js",
+      },
+      {
+        key: "3d-modeling",
+        value: "blander",
+      },
+      {
+        key: "animations ",
+        value: "gsap",
+      },
+      {
+        key: "chat bot",
+        value: "groq api",
+      },
+      {
+        key: "feedback",
+        value: "resend",
+      },
+      {
+        key: "deployment",
+        value: "vercel",
+      },
+    ],
+    projectLinks: [
+      {
+        linkImg: live,
+        linkTitle: "live",
+        linkUrl: "akashdp.dev",
+      },
+    ],
+  },
   // 17. CHAT WEB APPLICATION
   {
     id: 17,
