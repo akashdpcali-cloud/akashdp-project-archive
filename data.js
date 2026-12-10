@@ -37,6 +37,41 @@ export const aboutData = {
 
 // -------------------------  PROJECTS  ----------------------------
 export const projectsData = [
+  // 19. SQUAT & RISE
+  {
+    id: 19,
+    title: "squat & rise",
+    projectType: "android application",
+    projectImg: "./images/projects/19.jpeg",
+    projectDiscription:
+      "Squat & Rise is an Android alarm app that gets you out of bed. The alarm keeps ringing until you complete a set number of squats, so you're awake, moving, and energized before your day begins. It's also my first mobile application, and it marks my move from the web into mobile development.",
+    techStack: [
+      {
+        key: "frontend",
+        value: "react.js",
+      },
+      {
+        key: "tensorflow.js",
+        value: "pose detection",
+      },
+      {
+        key: "Capacitor",
+        value: "Mobile Wrapper",
+      },
+      {
+        key: "java",
+        value: "android logic",
+      },
+    ],
+    projectLinks: [
+      {
+        linkImg: live,
+        linkTitle: "download",
+        linkUrl:
+          "github.com/akashdpcali-cloud/SquatAndRaise/actions/runs/46856946405",
+      },
+    ],
+  },
   // 18. SPIDERMAN 3D PORTFOLIO
   {
     id: 18,
@@ -710,6 +745,48 @@ export const projectsData = [
 
 // -------------------------- ACHIVEMENTS ---------------------------
 export const achivements = [
+  // 3 MAX PULL UPS
+  {
+    id: 100003,
+    title: "astonishing awards Project of the day",
+    projectType: "Award",
+    projectImg: "./images/achivements/3.png",
+
+    techStack: [
+      {
+        key: "website",
+        value: "portfolio",
+      },
+    ],
+    projectLinks: [
+      {
+        linkImg: live,
+        linkTitle: "Live",
+        linkUrl: "astonishingawards.com/nominee/akash-d-p-3d-portfolio/",
+      },
+    ],
+  },
+  // 2 MAX PULL UPS
+  {
+    id: 100002,
+    title: "WD Favourite web design",
+    projectType: "Award",
+    projectImg: "./images/achivements/2.png",
+
+    techStack: [
+      {
+        key: "website",
+        value: "portfolio",
+      },
+    ],
+    projectLinks: [
+      {
+        linkImg: live,
+        linkTitle: "Live",
+        linkUrl: "wdawards.com/web/akash-d-p-3d-portfolio",
+      },
+    ],
+  },
   // 1 MAX PULL UPS
   {
     id: 100001,
